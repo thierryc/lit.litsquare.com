@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Support and frequently asked questions for LitSquare Lit.">
+  <title>Support — LitSquare Lit</title>
+  <link rel="icon" href="/app-icon.png">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="LitSquare Lit home">
+      <img src="/app-icon.png" width="42" height="42" alt="">
+      <span>LitSquare Lit</span>
+    </a>
+    <nav aria-label="Primary navigation"><a aria-current="page" href="/support/">Support</a><a href="/privacy/">Privacy</a></nav>
+  </header>
+
+  <main class="page-shell">
+    <header class="page-title">
+      <p class="eyebrow">Support</p>
+      <h1>How can we help?</h1>
+      <p>Find quick answers below or report a reproducible problem in the public issue tracker.</p>
+      <a class="button-link" href="https://github.com/thierryc/lit.litsquare.com/issues/new/choose">Report an issue</a>
+    </header>
+
+    <section class="faq" aria-label="Frequently asked questions">
+      <article><h2>Which images can I open?</h2><p>Lit supports JPEG, PNG, HEIC/HEIF, and TIFF. Embedded orientation and color profiles are honored, and supported gain-map images are expanded for HDR editing.</p></article>
+      <article><h2>Why does my preview look less bright?</h2><p>The current display may not have enough headroom for the selected peak. Lit shows a headroom indicator and tone-maps the preview for the display without changing the export target.</p></article>
+      <article><h2>Which export should I choose?</h2><p>Adaptive HDR JPEG is the most broadly compatible HDR choice because it includes an SDR fallback. Use 10-bit HDR HEIC for a PQ master and SDR JPEG or PNG for conventional displays.</p></article>
+      <article><h2>Does Lit upload my images?</h2><p>No. Image processing and export happen on your device. Lit has no account, cloud service, analytics, or tracking.</p></article>
+      <article><h2>Does Lit save projects?</h2><p>Version 1 uses temporary, non-destructive editing sessions. Export the finished image before closing the source; no project document is saved automatically.</p></article>
+      <article><h2>What should an issue report include?</h2><p>Include the platform and OS version, source format, export format, the steps that reproduce the issue, and whether the display supports HDR. Do not attach private images.</p></article>
+    </section>
+  </main>
+
+  <footer><p>© 2026 LitSquare. All rights reserved.</p><div><a href="/">Product</a><a href="/privacy/">Privacy</a></div></footer>
+</body>
+</html>
